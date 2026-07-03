@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/96cb669a-6bee-4013-973c-8da281a82f56
+
+
+
 # micro-jepa
 
 micro-jepa is a compact, from-scratch implementation of a JEPA-style architecture for a 2D navigation task. It is designed as an educational toy: the agent collects experience, learns a latent world model, and plans actions in latent space without relying on reward labels or text.
